@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <title>نظامك التدريبي</title>
+    <style>
+        body { background: #000; color: #fff; font-family: sans-serif; padding: 20px; }
+        .container { max-width: 800px; margin: auto; background: #111; padding: 20px; border-radius: 15px; border: 2px solid #f5c842; }
+        table { width: 100%; border-collapse: collapse; margin: 20px 0; }
+        th, td { border: 1px solid #333; padding: 12px; text-align: center; }
+        th { background: #f5c842; color: #000; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h2 id="user-welcome" style="color: #f5c842;"></h2>
+
+    <h3>🍎 الجدول الغذائي</h3>
+    <table>
+        <tr><th>الوجبة</th><th>المكونات</th><th>الملاحظات</th></tr>
+        <tr><td>الإفطار</td><td>بيض + شوفان</td><td>الساعة 8 صباحاً</td></tr>
+        <tr><td>الغداء</td><td>صدر دجاج + أرز</td><td>150 جرام بروتين</td></tr>
+        <tr><td>العشاء</td><td>زبادي + سلطة</td><td>خفيف قبل النوم</td></tr>
+    </table>
+
+    <h3>💪 الجدول التدريبي</h3>
+    <table>
+        <tr><th>اليوم</th><th>العضلة</th><th>التمارين</th></tr>
+        <tr><td>الأحد</td><td>صدر (Push)</td><td>بنش برس، تفتيح، تريسبس</td></tr>
+        <tr><td>الثلاثاء</td><td>ظهر (Pull)</td><td>سحب علوي، تجديف، بايسبس</td></tr>
+    </table>
+    
+    <button onclick="window.location.href='index.html'" style="background: #ff4d4d; color: #fff; padding: 10px; border: none; cursor: pointer;">تسجيل خروج</button>
+</div>
+
+<script>
+    // ده الكود اللي بيجيب الاسم اللي اتسجل في صفحة الدخول
+    let clientName = localStorage.getItem("clientName");
+    document.getElementById("user-welcome").innerText = "أهلاً يا " + clientName + "، ده نظامكِ الخاص";
+</script>
+
+</body>
+</html>
